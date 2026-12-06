@@ -1,4 +1,6 @@
 fastapi
 uvicorn
-optimum[onnxruntime]
-transformers
+onnxruntime
+tokenizers
+huggingface_hub
+numpy
